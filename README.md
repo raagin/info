@@ -77,6 +77,6 @@ bulk image uploads and sorting. I plan to share this module as open source
 - https://github.com/raagin/django-streamfield
 
 ## My web-site
-[https://raagin.ru](raagin.ru)
+[https://raagin.ru](raagin.ru)  
 [https://raagin.com](https://raagin.com)
 

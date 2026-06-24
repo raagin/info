@@ -3,7 +3,7 @@
 I'am a full stack developer and web-designer sometimes)
 
 ## Experience
-- Full stack web-development (>10 years)
+- Full stack web-development
 - Web-design
 - UX/UI
 - Graphic design (just a little)
@@ -11,7 +11,7 @@ I'am a full stack developer and web-designer sometimes)
 ## Skills
 I can work from idea to product launch.
 Normally i work with graphic designers, SEO specialists and business representatives. 
-I make mockups and prototypes with XD, plan architecture of applications, a structure of the database. 
+I make mockups and prototypes with Figma or XD, plan architecture of applications, a structure of the database. 
 HTML layout, styling, JS-coding and Python backend or/and API with Django Rest Framework.  
 I love learning new things.
 
@@ -21,11 +21,13 @@ I love learning new things.
 - NodeJS as front-end builder (Webpack, Vite, Gulp)
 - HTML5 (Bootstrap, etc)
 - SCSS/SASS/Tailwind CSS
+- Postgres DB
 - Git
 - Docker
 - Mac/Linux
 
 ## Design instruments:
+- Figma
 - Adobe XD
 - Adobe Photoshop
 - Adobe Illustrator
@@ -33,10 +35,19 @@ I love learning new things.
 
 ## Additional expirience
 - Shopify 2.0 theme development
+- WordPress
 - Ruby On Rails
 - Kirby CMS (PHP)
 
 ## Selected works:
+[https://unity.moscow/](https://unity.moscow/)
+design / front-end / back-end / administrative interface / launch  
+The site uses: GSAP Animation by scroling
+
+[https://apd.moscow/](https://apd.moscow/)
+design / front-end / back-end / administrative interface / launch
+Calculation and automatisation
+
 [https://black-corporation.com/](https://black-corporation.com/)   
 design / front-end / back-end / administrative interface / launch  
 Online store.
@@ -62,30 +73,10 @@ design / front-end / back-end / administrative interface / launch
 Old project with a lot of redesigns and improvements. For this project i made
 bulk image uploads and sorting. I plan to share this module as open source
 
-https://growor.com/  
-front-end / back-end / administrative interface / launch  
-With JS scroll animations
-
-https://www.drinkdayone.com/  
-technical design / front-end / Shopify theme 
-
-https://ufocalifornia.com/
-Creative Company of my friends
-
-https://kano.rest/  
-http://unity.moscow   
-http://313stuff.com   
-http://maria.levinskaya.ru   
-design / front-end / back-end / administrative interface / launch  
-Small websites.
-
-http://hcsibir.ru  
-design / front-end / back-end partialy / administrative interface / launch  
-Back-end: Ruby On Rails
-
 ## Open Source
 - https://github.com/raagin/django-streamfield
 
 ## My web-site
-https://raagin.ru
+[https://raagin.ru](raagin.ru)
+[https://raagin.com](https://raagin.com)
 
